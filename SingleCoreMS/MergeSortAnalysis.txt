@@ -1,0 +1,1059 @@
+#M1
+machdep.cpu.cores_per_package: 8
+machdep.cpu.core_count: 8
+machdep.cpu.logical_per_package: 8
+machdep.cpu.thread_count: 8
+machdep.cpu.brand_string: Apple M1
+
+69194.34 ms
+         283223985 function calls (253223961 primitive calls) in 96.477 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      3/1    0.000    0.000   96.477   96.477 {built-in method builtins.exec}
+        1    0.995    0.995   96.477   96.477 SortMergeSort.py:1(<module>)
+19999999/1    5.325    0.000   69.197   69.197 SortMergeSort.py:4(mergeSort)
+  9999999   47.107    0.000   63.872    0.000 SortMergeSort.py:12(merge)
+        1    0.001    0.001   26.186   26.186 ast.py:54(literal_eval)
+        1    1.337    1.337   22.426   22.426 ast.py:30(parse)
+        1   21.090   21.090   21.090   21.090 {built-in method builtins.compile}
+233222794   16.765    0.000   16.765    0.000 {method 'append' of 'list' objects}
+10000001/1    3.269    0.000    3.758    3.758 ast.py:84(_convert)
+ 10000035    0.489    0.000    0.489    0.000 {built-in method builtins.isinstance}
+      5/1    0.000    0.000    0.059    0.059 <frozen importlib._bootstrap>:1349(_find_and_load)
+      5/1    0.000    0.000    0.059    0.059 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+      5/1    0.000    0.000    0.058    0.058 <frozen importlib._bootstrap>:911(_load_unlocked)
+      2/1    0.000    0.000    0.058    0.058 <frozen importlib._bootstrap_external>:1020(exec_module)
+     13/2    0.000    0.000    0.058    0.029 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+        1    0.000    0.000    0.058    0.058 random.py:1(<module>)
+        5    0.000    0.000    0.056    0.011 <frozen importlib._bootstrap>:806(module_from_spec)
+        3    0.000    0.000    0.056    0.019 <frozen importlib._bootstrap_external>:1318(create_module)
+        3    0.056    0.019    0.056    0.019 {built-in method _imp.create_dynamic}
+        1    0.030    0.030    0.040    0.040 {method 'read' of '_io.TextIOWrapper' objects}
+        1    0.000    0.000    0.016    0.016 bisect.py:1(<module>)
+        1    0.000    0.000    0.010    0.010 <frozen codecs>:322(decode)
+        1    0.010    0.010    0.010    0.010 {built-in method _codecs.utf_8_decode}
+        5    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:1240(_find_spec)
+        5    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1551(find_spec)
+        5    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1522(_get_spec)
+       18    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1624(find_spec)
+        2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1093(get_code)
+        2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1214(get_data)
+       27    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:145(_path_stat)
+       27    0.001    0.000    0.001    0.000 {built-in method posix.stat}
+        2    0.000    0.000    0.000    0.000 {method 'read' of '_io.BufferedReader' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:155(_path_is_mode_type)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:164(_path_isfile)
+       24    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+        2    0.000    0.000    0.000    0.000 {built-in method _io.open_code}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:416(__enter__)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:304(acquire)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1675(_fill_cache)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:782(_compile_bytecode)
+        2    0.000    0.000    0.000    0.000 {built-in method marshal.loads}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method posix.listdir}
+        1    0.000    0.000    0.000    0.000 {built-in method _io.open}
+       80    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:131(_path_join)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:162(__enter__)
+       23    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1500(_path_importer_cache)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:733(_init_module_attrs)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1487(_path_hooks)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:124(setdefault)
+        7    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:632(cached)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1619(_get_spec)
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.__build_class__}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:642(_get_cached)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:74(__new__)
+        1    0.000    0.000    0.000    0.000 <frozen zipimport>:68(__init__)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:513(cache_from_source)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1716(path_hook_for_FileFinder)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:420(__exit__)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:426(_get_module_lock)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1326(exec_module)
+        1    0.000    0.000    0.000    0.000 random.py:119(__init__)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:833(spec_from_file_location)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:372(release)
+        1    0.000    0.000    0.000    0.000 random.py:128(seed)
+      164    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+       84    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 {built-in method _imp.exec_dynamic}
+        1    0.000    0.000    0.000    0.000 {function Random.seed at 0x104f37c40}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1598(__init__)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:137(_path_split)
+       91    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:491(_verbose_message)
+        2    0.000    0.000    0.000    0.000 {built-in method time.time}
+        1    0.000    0.000    0.000    0.000 {built-in method posix.register_at_fork}
+        1    0.000    0.000    0.000    0.000 {built-in method math.sqrt}
+        1    0.000    0.000    0.000    0.000 random.py:103(Random)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1233(path_stats)
+       30    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:445(cb)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:697(_classify_pyc)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1128(find_spec)
+        2    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:82(remove)
+       32    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:982(find_spec)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:169(_path_isdir)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:190(_path_abspath)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:645(parent)
+        3    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(__init__)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:79(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:89(_unpack_uint32)
+       15    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1222(__enter__)
+       15    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1226(__exit__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:185(_path_isabs)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+       18    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:67(_relax_case)
+        5    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+       11    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:139(<genexpr>)
+       15    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+        5    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+       14    0.000    0.000    0.000    0.000 {method 'lower' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:730(_validate_timestamp_pyc)
+        1    0.000    0.000    0.000    0.000 random.py:225(__init_subclass__)
+       25    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+       10    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        5    0.000    0.000    0.000    0.000 {built-in method _imp.find_frozen}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:674(_check_name_wrapper)
+        5    0.000    0.000    0.000    0.000 {built-in method _weakref._remove_dead_weakref}
+       25    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        8    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+        8    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+        5    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+        5    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0x1056a4058}
+        9    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1604(<genexpr>)
+       10    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:312(__init__)
+        6    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:599(__init__)
+        5    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        5    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+        4    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 random.py:880(SystemRandom)
+        1    0.000    0.000    0.000    0.000 {built-in method math.exp}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(__init__)
+        1    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1307(__init__)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:158(__init__)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:653(has_location)
+        2    0.000    0.000    0.000    0.000 {built-in method math.log}
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:263(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1184(__init__)
+        2    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1209(get_filename)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1017(create_module)
+
+28311.08 ms range(10000000)
+
+#PARAM Utkarsh XEON Platinum
+Architecture:          x86_64
+    CPU op-mode(s):        32-bit, 64-bit
+    Byte Order:            Little Endian
+CPU(s):                48
+    On-line CPU(s) list:   0-47
+Thread(s) per core:    1
+Core(s) per socket:    24
+Socket(s):             2
+NUMA node(s):          2
+Vendor ID:             GenuineIntel
+    CPU family:            6
+    Model:                 85
+    Model name:            Intel(R) Xeon(R) Platinum 8268 CPU @ 2.90GHz
+    Stepping:              7
+    CPU MHz:               1199.896
+    CPU max MHz:           3900.0000
+    CPU min MHz:           1200.0000
+    BogoMIPS:              5800.00
+    Virtualization:        VT-x
+    L1d cache:             32K
+    L1i cache:             32K
+    L2 cache:              1024K
+    L3 cache:              36608K
+NUMA node0 CPU(s):     0-23
+NUMA node1 CPU(s):     24-47
+
+81642.83 ms
+         303225250 function calls (273225203 primitive calls) in 111.558 seconds
+
+   Ordered by: standard name
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:103(release)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:143(__init__)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:147(__enter__)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:151(__exit__)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:157(_get_module_lock)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:176(cb)
+     18/2    0.000    0.000    0.010    0.005 <frozen importlib._bootstrap>:211(_call_with_frames_removed)
+      183    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:222(_verbose_message)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(_requires_builtin_wrapper)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:307(__init__)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:311(__enter__)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:318(__exit__)
+       44    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:321(<genexpr>)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:35(_new_module)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:369(__init__)
+       14    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:403(cached)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:416(parent)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:424(has_location)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:433(spec_from_loader)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:504(_init_module_attrs)
+       11    0.000    0.000    0.007    0.001 <frozen importlib._bootstrap>:564(module_from_spec)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:58(__init__)
+     11/2    0.000    0.000    0.011    0.005 <frozen importlib._bootstrap>:651(_load_unlocked)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:707(find_spec)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:728(create_module)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:736(exec_module)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:753(is_package)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:78(acquire)
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:780(find_spec)
+       31    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:843(__enter__)
+       31    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:847(__exit__)
+       11    0.000    0.000    0.003    0.000 <frozen importlib._bootstrap>:870(_find_spec)
+     11/2    0.000    0.000    0.012    0.006 <frozen importlib._bootstrap>:936(_find_and_load_unlocked)
+     11/2    0.000    0.000    0.012    0.006 <frozen importlib._bootstrap>:966(_find_and_load)
+       12    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:997(_handle_fromlist)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1067(_path_hooks)
+       46    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1080(_path_importer_cache)
+       10    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap_external>:1117(_get_spec)
+       10    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap_external>:1149(find_spec)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1196(__init__)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1202(<genexpr>)
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1228(_get_spec)
+       36    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap_external>:1233(find_spec)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1281(_fill_cache)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1322(path_hook_for_FileFinder)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:263(cache_from_source)
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:361(_get_cached)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:393(_check_name_wrapper)
+       36    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:41(_relax_case)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:430(_validate_bytecode_header)
+        4    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:485(_compile_bytecode)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:52(_r_long)
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:524(spec_from_file_location)
+      160    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:57(_path_join)
+      160    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:59(<listcomp>)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:63(_path_split)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:669(create_module)
+      4/2    0.000    0.000    0.011    0.005 <frozen importlib._bootstrap_external>:672(exec_module)
+        4    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:743(get_code)
+       51    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:75(_path_stat)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:800(__init__)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:825(get_filename)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:830(get_data)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:840(path_stats)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:85(_path_is_mode_type)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:908(__init__)
+        6    0.000    0.000    0.006    0.001 <frozen importlib._bootstrap_external>:919(create_module)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:927(exec_module)
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:94(_path_isfile)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:99(_path_isdir)
+        1    0.000    0.000    0.000    0.000 _bootlocale.py:23(getpreferredencoding)
+        1    0.000    0.000    0.000    0.000 ast.py:229(NodeVisitor)
+        1    0.000    0.000    0.000    0.000 ast.py:26(<module>)
+        1    0.000    0.000    0.000    0.000 ast.py:266(NodeTransformer)
+        1    0.000    0.000   20.946   20.946 ast.py:30(parse)
+        1    0.000    0.000   28.732   28.732 ast.py:40(literal_eval)
+10000001/1    4.988    0.000    7.785    7.785 ast.py:51(_convert)
+        1    0.000    0.000    0.000    0.000 bisect.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 codecs.py:259(__init__)
+        1    0.000    0.000    0.000    0.000 codecs.py:308(__init__)
+        1    0.000    0.000    0.018    0.018 codecs.py:318(decode)
+       14    0.000    0.000    0.001    0.000 hashlib.py:123(__get_openssl_constructor)
+        1    0.000    0.000    0.007    0.007 hashlib.py:54(<module>)
+        8    0.000    0.000    0.001    0.000 hashlib.py:79(__get_builtin_constructor)
+        1    1.038    1.038  111.558  111.558 ms.py:1(<module>)
+  9999999   65.212    0.000   75.007    0.000 ms.py:12(merge)
+19999999/1    6.636    0.000   81.643   81.643 ms.py:4(mergeSort)
+        1    0.000    0.000    0.010    0.010 random.py:38(<module>)
+        1    0.000    0.000    0.000    0.000 random.py:668(SystemRandom)
+        1    0.000    0.000    0.000    0.000 random.py:71(Random)
+        1    0.000    0.000    0.000    0.000 random.py:87(__init__)
+        1    0.000    0.000    0.000    0.000 random.py:96(seed)
+        1    0.018    0.018    0.018    0.018 {built-in method _codecs.utf_8_decode}
+       10    0.000    0.000    0.000    0.000 {built-in method _hashlib.get_fips_mode}
+        1    0.000    0.000    0.000    0.000 {built-in method _hashlib.openssl_md5}
+        1    0.000    0.000    0.000    0.000 {built-in method _hashlib.openssl_sha1}
+        1    0.000    0.000    0.000    0.000 {built-in method _hashlib.openssl_sha224}
+        1    0.000    0.000    0.000    0.000 {built-in method _hashlib.openssl_sha256}
+        1    0.000    0.000    0.000    0.000 {built-in method _hashlib.openssl_sha384}
+        1    0.000    0.000    0.000    0.000 {built-in method _hashlib.openssl_sha512}
+        4    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+       53    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+        1    0.000    0.000    0.000    0.000 {built-in method _imp.create_builtin}
+        6    0.006    0.001    0.006    0.001 {built-in method _imp.create_dynamic}
+        1    0.000    0.000    0.000    0.000 {built-in method _imp.exec_builtin}
+        6    0.000    0.000    0.000    0.000 {built-in method _imp.exec_dynamic}
+       11    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+       10    0.000    0.000    0.000    0.000 {built-in method _imp.is_frozen}
+       53    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        1    0.000    0.000    0.000    0.000 {built-in method _locale.nl_langinfo}
+       22    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+       22    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.__build_class__}
+       11    0.000    0.000    0.000    0.000 {built-in method builtins.any}
+        1   20.946   20.946   20.946   20.946 {built-in method builtins.compile}
+      5/1    0.000    0.000  111.558  111.558 {built-in method builtins.exec}
+       70    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+       14    0.000    0.000    0.000    0.000 {built-in method builtins.globals}
+       72    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+ 30000058    2.798    0.000    2.798    0.000 {built-in method builtins.isinstance}
+       17    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+        8    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        1    0.000    0.000    0.000    0.000 {built-in method io.open}
+        4    0.001    0.000    0.001    0.000 {built-in method marshal.loads}
+        1    0.000    0.000    0.000    0.000 {built-in method math.exp}
+        2    0.000    0.000    0.000    0.000 {built-in method math.log}
+        1    0.000    0.000    0.000    0.000 {built-in method math.sqrt}
+       18    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+       10    0.000    0.000    0.000    0.000 {built-in method posix.getcwd}
+        1    0.000    0.000    0.000    0.000 {built-in method posix.listdir}
+       51    0.001    0.000    0.001    0.000 {built-in method posix.stat}
+        2    0.000    0.000    0.000    0.000 {built-in method time.time}
+        1    0.000    0.000    0.000    0.000 {function Random.seed at 0x7f38c5974bf8}
+233222784    9.794    0.000    9.794    0.000 {method 'append' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+       16    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+       32    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+      168    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+        4    0.000    0.000    0.000    0.000 {method 'read' of '_io.FileIO' objects}
+        1    0.115    0.115    0.133    0.133 {method 'read' of '_io.TextIOWrapper' objects}
+       74    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+      328    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 {method 'union' of 'set' objects}
+
+63181.66 ms range(10000000)
+
+#COLAB AMD 
+Architecture:                x86_64
+  CPU op-mode(s):            32-bit, 64-bit
+  Address sizes:             48 bits physical, 48 bits virtual
+  Byte Order:                Little Endian
+CPU(s):                      2
+  On-line CPU(s) list:       0,1
+Vendor ID:                   AuthenticAMD
+  Model name:                AMD EPYC 7B12
+    CPU family:              23
+    Model:                   49
+    Thread(s) per core:      2
+    Core(s) per socket:      1
+    Socket(s):               1
+    Stepping:                0
+    BogoMIPS:                4499.99
+
+ 10000022    1.211    0.000    1.211    0.000 {built-in method builtins.isinstance}
+        1    0.057    0.057    0.096    0.096 {method 'read' of '_io.TextIOWrapper' objects}
+        1    0.000    0.000    0.039    0.039 <frozen codecs>:319(decode)
+        1    0.039    0.039    0.039    0.039 {built-in method _codecs.utf_8_decode}
+      6/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:1349(_find_and_load)
+      6/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+      6/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:911(_load_unlocked)
+      2/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap_external>:993(exec_module)
+     12/2    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+        1    0.000    0.000    0.001    0.001 random.py:1(<module>)
+        6    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:1240(_find_spec)
+        2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1066(get_code)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1524(find_spec)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1495(_get_spec)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1597(find_spec)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:755(_compile_bytecode)
+        2    0.000    0.000    0.000    0.000 {built-in method marshal.loads}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:416(__enter__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:806(module_from_spec)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:304(acquire)
+        1    0.000    0.000    0.000    0.000 bisect.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:733(_init_module_attrs)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:989(create_module)
+       32    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:126(_path_join)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1187(get_data)
+        4    0.000    0.000    0.000    0.000 {built-in method _imp.create_builtin}
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.__build_class__}
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1473(_path_importer_cache)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:162(__enter__)
+       12    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:140(_path_stat)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:426(_get_module_lock)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1460(_path_hooks)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:486(cache_from_source)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:982(find_spec)
+       12    0.000    0.000    0.000    0.000 {built-in method posix.stat}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:420(__exit__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:124(setdefault)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1648(_fill_cache)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:632(cached)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:372(release)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:997(exec_module)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:615(_get_cached)
+        1    0.000    0.000    0.000    0.000 {built-in method posix.listdir}
+        4    0.000    0.000    0.000    0.000 {built-in method _imp.exec_builtin}
+        6    0.000    0.000    0.000    0.000 __init__.py:102(find_spec)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:662(spec_from_loader)
+        1    0.000    0.000    0.000    0.000 {built-in method _io.open}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method _io.open_code}
+        1    0.000    0.000    0.000    0.000 random.py:126(__init__)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1689(path_hook_for_FileFinder)
+        1    0.000    0.000    0.000    0.000 random.py:135(seed)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:74(__new__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1592(_get_spec)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:132(_path_split)
+        2    0.000    0.000    0.000    0.000 {method 'read' of '_io.BufferedReader' objects}
+       68    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 {function Random.seed at 0x7d811bd3ea20}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1571(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(__init__)
+        1    0.000    0.000    0.000    0.000 <frozen zipimport>:64(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:806(spec_from_file_location)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:150(_path_is_mode_type)
+       36    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:445(cb)
+        1    0.000    0.000    0.000    0.000 random.py:110(Random)
+       34    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:159(_path_isfile)
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:670(_classify_pyc)
+       16    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1222(__enter__)
+       38    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:491(_verbose_message)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:84(_unpack_uint32)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1206(path_stats)
+       16    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1226(__exit__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:703(_validate_timestamp_pyc)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:82(remove)
+        2    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+       22    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method builtins.locals}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:501(_requires_builtin_wrapper)
+        6    0.000    0.000    0.000    0.000 {method 'format' of 'str' objects}
+       28    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:79(__init__)
+        3    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+       27    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1128(find_spec)
+        6    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+       18    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:164(_path_isdir)
+       28    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+       17    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:134(<genexpr>)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:645(parent)
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:309(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method math.exp}
+        2    0.000    0.000    0.000    0.000 {built-in method time.time}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:647(_check_name_wrapper)
+       12    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:185(_path_abspath)
+        6    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+        1    0.000    0.000    0.000    0.000 random.py:222(__init_subclass__)
+        6    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0xa22b20}
+        6    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+        4    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+       12    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:599(__init__)
+        6    0.000    0.000    0.000    0.000 {built-in method _weakref._remove_dead_weakref}
+        6    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method _imp.find_frozen}
+        6    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:180(_path_isabs)
+        1    0.000    0.000    0.000    0.000 {built-in method posix.getcwd}
+        4    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        1    0.000    0.000    0.000    0.000 random.py:876(SystemRandom)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1577(<genexpr>)
+        2    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(__init__)
+        2    0.000    0.000    0.000    0.000 {built-in method math.log}
+        6    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        1    0.000    0.000    0.000    0.000 {built-in method posix.register_at_fork}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:653(has_location)
+        1    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:158(__init__)
+        6    0.000    0.000    0.000    0.000 __init__.py:109(<lambda>)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:71(_relax_case)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1014(is_package)
+        2    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:260(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1157(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:990(create_module)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1182(get_filename)
+        1    0.000    0.000    0.000    0.000 {built-in method math.sqrt}
+
+33963.43 ms range(10000000)
+
+#COLAB XEON 
+Architecture:                x86_64
+  CPU op-mode(s):            32-bit, 64-bit
+  Address sizes:             46 bits physical, 48 bits virtual
+  Byte Order:                Little Endian
+CPU(s):                      2
+  On-line CPU(s) list:       0,1
+Vendor ID:                   GenuineIntel
+  Model name:                Intel(R) Xeon(R) CPU @ 2.20GHz
+    CPU family:              6
+    Model:                   79
+    Thread(s) per core:      2
+    Core(s) per socket:      1
+    Socket(s):               1
+    Stepping:                0
+    BogoMIPS:                4399.99
+    Flags:                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pg
+                             e mca cmov pat pse36 clflush mmx fxsr sse sse2 ss h
+                             t syscall nx pdpe1gb rdtscp lm constant_tsc rep_goo
+                             d nopl xtopology nonstop_tsc cpuid tsc_known_freq p
+                             ni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2ap
+                             ic movbe popcnt aes xsave avx f16c rdrand hyperviso
+                             r lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp fs
+                             gsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invp
+                             cid rtm rdseed adx smap xsaveopt arat md_clear arch
+                             _capabilities
+Virtualization features:     
+  Hypervisor vendor:         KVM
+  Virtualization type:       full
+Caches (sum of all):         
+  L1d:                       32 KiB (1 instance)
+  L1i:                       32 KiB (1 instance)
+  L2:                        256 KiB (1 instance)
+  L3:                        55 MiB (1 instance)
+NUMA:                        
+  NUMA node(s):              1
+  NUMA node0 CPU(s):         0,1
+Vulnerabilities:             
+  Gather data sampling:      Not affected
+  Indirect target selection: Vulnerable
+  Itlb multihit:             Not affected
+  L1tf:                      Mitigation; PTE Inversion
+  Mds:                       Vulnerable; SMT Host state unknown
+  Meltdown:                  Vulnerable
+  Mmio stale data:           Vulnerable
+  Reg file data sampling:    Not affected
+  Retbleed:                  Vulnerable
+  Spec rstack overflow:      Not affected
+  Spec store bypass:         Vulnerable
+  Spectre v1:                Vulnerable: __user pointer sanitization and usercop
+                             y barriers only; no swapgs barriers
+  Spectre v2:                Vulnerable; IBPB: disabled; STIBP: disabled; PBRSB-
+                             eIBRS: Not affected; BHI: Vulnerable
+  Srbds:                     Not affected
+  Tsa:                       Not affected
+  Tsx async abort:           Vulnerable
+
+139271.20 ms
+         283223684 function calls (253223658 primitive calls) in 184.410 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      3/1    0.000    0.000  184.410  184.410 {built-in method builtins.exec}
+        1    1.581    1.581  184.410  184.410 SortMergeSort.py:1(<module>)
+19999999/1   12.555    0.000  139.271  139.271 SortMergeSort.py:4(mergeSort)
+  9999999   87.351    0.000  126.716    0.000 SortMergeSort.py:12(merge)
+        1    0.003    0.003   43.494   43.494 ast.py:56(literal_eval)
+233222796   39.365    0.000   39.365    0.000 {method 'append' of 'list' objects}
+        1    1.681    1.681   36.183   36.183 ast.py:34(parse)
+        1   34.503   34.503   34.503   34.503 {built-in method builtins.compile}
+10000001/1    5.970    0.000    7.308    7.308 ast.py:86(_convert)
+ 10000022    1.339    0.000    1.339    0.000 {built-in method builtins.isinstance}
+        1    0.036    0.036    0.062    0.062 {method 'read' of '_io.TextIOWrapper' objects}
+        1    0.000    0.000    0.026    0.026 <frozen codecs>:319(decode)
+        1    0.026    0.026    0.026    0.026 {built-in method _codecs.utf_8_decode}
+      6/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:1349(_find_and_load)
+      6/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+      6/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:911(_load_unlocked)
+      2/1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap_external>:993(exec_module)
+     12/2    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+        1    0.000    0.000    0.001    0.001 random.py:1(<module>)
+        6    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:1240(_find_spec)
+        2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1524(find_spec)
+        2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1495(_get_spec)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1066(get_code)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1597(find_spec)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:755(_compile_bytecode)
+        2    0.000    0.000    0.000    0.000 {built-in method marshal.loads}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:806(module_from_spec)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:416(__enter__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1187(get_data)
+       12    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:140(_path_stat)
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1473(_path_importer_cache)
+       12    0.000    0.000    0.000    0.000 {built-in method posix.stat}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1460(_path_hooks)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:304(acquire)
+        2    0.000    0.000    0.000    0.000 {built-in method _io.open_code}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1689(path_hook_for_FileFinder)
+        1    0.000    0.000    0.000    0.000 bisect.py:1(<module>)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:150(_path_is_mode_type)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:733(_init_module_attrs)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:159(_path_isfile)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:989(create_module)
+       38    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:491(_verbose_message)
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.__build_class__}
+        4    0.000    0.000    0.000    0.000 {built-in method _imp.create_builtin}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:164(_path_isdir)
+       32    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:126(_path_join)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:162(__enter__)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:486(cache_from_source)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:632(cached)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:124(setdefault)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1648(_fill_cache)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:997(exec_module)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:615(_get_cached)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:426(_get_module_lock)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:982(find_spec)
+        4    0.000    0.000    0.000    0.000 {built-in method _imp.exec_builtin}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method posix.listdir}
+        1    0.000    0.000    0.000    0.000 {built-in method _io.open}
+        6    0.000    0.000    0.000    0.000 __init__.py:102(find_spec)
+        1    0.000    0.000    0.000    0.000 random.py:126(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:420(__exit__)
+        1    0.000    0.000    0.000    0.000 random.py:135(seed)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1592(_get_spec)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1571(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:662(spec_from_loader)
+        2    0.000    0.000    0.000    0.000 {method 'read' of '_io.BufferedReader' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:372(release)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:74(__new__)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:132(_path_split)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:806(spec_from_file_location)
+        1    0.000    0.000    0.000    0.000 {function Random.seed at 0x797a3f4b2a20}
+        1    0.000    0.000    0.000    0.000 <frozen zipimport>:64(__init__)
+        1    0.000    0.000    0.000    0.000 random.py:110(Random)
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:445(cb)
+       68    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+       34    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:670(_classify_pyc)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1206(path_stats)
+        2    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+       36    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method math.exp}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:84(_unpack_uint32)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:134(<genexpr>)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:82(remove)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:703(_validate_timestamp_pyc)
+        3    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+       16    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1222(__enter__)
+       16    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1226(__exit__)
+        6    0.000    0.000    0.000    0.000 {method 'format' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method builtins.locals}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:501(_requires_builtin_wrapper)
+       22    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:79(__init__)
+       17    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+       27    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+       28    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1128(find_spec)
+        2    0.000    0.000    0.000    0.000 {built-in method time.time}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:645(parent)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+       18    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method posix.getcwd}
+       28    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:647(_check_name_wrapper)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:185(_path_abspath)
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:309(__init__)
+        6    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+       12    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        1    0.000    0.000    0.000    0.000 random.py:222(__init_subclass__)
+        4    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0xa22b20}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:180(_path_isabs)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:599(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+        6    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method _weakref._remove_dead_weakref}
+       12    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        2    0.000    0.000    0.000    0.000 {built-in method _imp.find_frozen}
+        1    0.000    0.000    0.000    0.000 random.py:876(SystemRandom)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1577(<genexpr>)
+        6    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        6    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        4    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+        6    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+        2    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method posix.register_at_fork}
+        2    0.000    0.000    0.000    0.000 {built-in method math.log}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:653(has_location)
+        1    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 __init__.py:109(<lambda>)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:158(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:71(_relax_case)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1014(is_package)
+        2    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1157(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:990(create_module)
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:260(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method math.sqrt}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1182(get_filename)
+
+49860.12 ms range(10000000)
+
+#MOBILE MOTOROLA
+Architecture:           aarch64
+  CPU op-mode(s):       32-bit, 64-bit
+  Byte Order:           Little Endian
+CPU(s):                 8
+  On-line CPU(s) list:  0-7
+Vendor ID:              ARM
+  Model name:           Cortex-A55
+    Model:              0
+    Thread(s) per core: 1
+    Core(s) per socket: 6
+    Socket(s):          1
+    Stepping:           r2p0
+    CPU(s) scaling MHz: 62%
+    CPU max MHz:        1804.8000
+    CPU min MHz:        300.0000
+    BogoMIPS:           38.40
+    Flags:              fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+  Model name:           Cortex-A78
+    Model:              1
+    Thread(s) per core: 1
+    Core(s) per socket: 2
+    Socket(s):          1
+    Stepping:           r1p1
+    CPU(s) scaling MHz: 63%
+    CPU max MHz:        2208.0000
+    CPU min MHz:        691.2000
+    BogoMIPS:           38.40
+    Flags:              fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+
+19609.54 ms
+         24952797 function calls (21952767 primitive calls) in 24.429 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      3/1    0.000    0.000   24.429   24.429 {built-in method builtins.exec}
+        1    0.311    0.311   24.429   24.429 ms.py:1(<module>)
+1999999/1    1.706    0.000   19.608   19.608 ms.py:4(mergeSort)
+   999999   11.815    0.000   17.902    0.000 ms.py:12(merge)
+ 19951436    6.087    0.000    6.087    0.000 {method 'append' of 'list' objects}
+        1    0.000    0.000    4.462    4.462 ast.py:56(literal_eval)
+        1    0.138    0.138    3.573    3.573 ast.py:34(parse)
+        1    3.435    3.435    3.435    3.435 {built-in method builtins.compile}
+1000001/1    0.730    0.000    0.888    0.888 ast.py:86(_convert)
+  1000039    0.158    0.000    0.158    0.000 {built-in method builtins.isinstance}
+        1    0.031    0.031    0.033    0.033 {method 'read' of '_io.TextIOWrapper' objects}
+      6/1    0.000    0.000    0.011    0.011 <frozen importlib._bootstrap>:1349(_find_and_load)
+      6/1    0.000    0.000    0.011    0.011 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+      6/1    0.000    0.000    0.011    0.011 <frozen importlib._bootstrap>:911(_load_unlocked)
+      2/1    0.000    0.000    0.011    0.011 <frozen importlib._bootstrap_external>:993(exec_module)
+     16/2    0.000    0.000    0.009    0.005 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+        1    0.000    0.000    0.009    0.009 random.py:1(<module>)
+        6    0.000    0.000    0.005    0.001 <frozen importlib._bootstrap>:806(module_from_spec)
+        4    0.000    0.000    0.005    0.001 <frozen importlib._bootstrap_external>:1291(create_module)
+        4    0.005    0.001    0.005    0.001 {built-in method _imp.create_dynamic}
+        1    0.000    0.000    0.002    0.002 <frozen codecs>:319(decode)
+        1    0.002    0.002    0.002    0.002 {built-in method _codecs.utf_8_decode}
+        2    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap_external>:1066(get_code)
+        2    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap_external>:1187(get_data)
+        6    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap>:1240(_find_spec)
+        6    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1524(find_spec)
+        6    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1495(_get_spec)
+       27    0.001    0.000    0.001    0.000 {built-in method builtins.len}
+        1    0.000    0.000    0.001    0.001 bisect.py:1(<module>)
+       22    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1597(find_spec)
+        1    0.001    0.001    0.001    0.001 {built-in method builtins.print}
+        2    0.001    0.001    0.001    0.001 {built-in method time.time}
+        1    0.001    0.001    0.001    0.001 {built-in method math.sqrt}
+        2    0.001    0.000    0.001    0.000 {method 'read' of '_io.BufferedReader' objects}
+        2    0.001    0.000    0.001    0.000 {built-in method _io.open_code}
+       30    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:140(_path_stat)
+       30    0.001    0.000    0.001    0.000 {built-in method posix.stat}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:755(_compile_bytecode)
+        2    0.000    0.000    0.000    0.000 {built-in method marshal.loads}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:416(__enter__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:159(_path_isfile)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:150(_path_is_mode_type)
+       96    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:126(_path_join)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:733(_init_module_attrs)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:304(acquire)
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.__build_class__}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:632(cached)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1299(exec_module)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:615(_get_cached)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1592(_get_spec)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:162(__enter__)
+        1    0.000    0.000    0.000    0.000 {built-in method _io.open}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:426(_get_module_lock)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:486(cache_from_source)
+        4    0.000    0.000    0.000    0.000 {built-in method _imp.exec_dynamic}
+       28    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1473(_path_importer_cache)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:124(setdefault)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:806(spec_from_file_location)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:420(__exit__)
+      196    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:372(release)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method posix.getcwd}
+      100    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+      110    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:491(_verbose_message)
+        1    0.000    0.000    0.000    0.000 random.py:126(__init__)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:132(_path_split)
+        1    0.000    0.000    0.000    0.000 random.py:135(seed)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:74(__new__)
+        2    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+       38    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 random.py:110(Random)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:670(_classify_pyc)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1206(path_stats)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:185(_path_abspath)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1128(find_spec)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:445(cb)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:645(parent)
+       36    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:982(find_spec)
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:180(_path_isabs)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(__init__)
+        1    0.000    0.000    0.000    0.000 {function Random.seed at 0x7aa2f60fe0}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:82(remove)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:84(_unpack_uint32)
+        6    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+        6    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+       10    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+       30    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+       18    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1226(__exit__)
+       18    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1222(__enter__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:79(__init__)
+       13    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:703(_validate_timestamp_pyc)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+        6    0.000    0.000    0.000    0.000 {built-in method _imp.find_frozen}
+       18    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:134(<genexpr>)
+       30    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        6    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 random.py:222(__init_subclass__)
+       12    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        6    0.000    0.000    0.000    0.000 {built-in method _weakref._remove_dead_weakref}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:647(_check_name_wrapper)
+        6    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0x7db380feb0}
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:309(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+       12    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        6    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+        4    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        6    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:71(_relax_case)
+       10    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        1    0.000    0.000    0.000    0.000 {built-in method posix.register_at_fork}
+        6    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        1    0.000    0.000    0.000    0.000 random.py:876(SystemRandom)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:599(__init__)
+        1    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(__init__)
+        2    0.000    0.000    0.000    0.000 {built-in method math.log}
+        1    0.000    0.000    0.000    0.000 {built-in method math.exp}
+        2    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:260(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:158(__init__)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1280(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:653(has_location)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1157(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:990(create_module)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1182(get_filename)
+
+8787.47 ms range(1000000)
+
+#MOBILE MI
+Architecture:           aarch64
+  CPU op-mode(s):       32-bit, 64-bit
+  Byte Order:           Little Endian
+CPU(s):                 8
+  On-line CPU(s) list:  0-7
+Vendor ID:              ARM
+  Model name:           Cortex-A55
+    Model:              0
+    Thread(s) per core: 1
+    Core(s) per socket: 6
+    Socket(s):          1
+    Stepping:           r1p0
+    CPU(s) scaling MHz: 100%
+    CPU max MHz:        1800.0000
+    CPU min MHz:        500.0000
+    BogoMIPS:           26.00
+    Flags:              fp asimd evtstrm aes pmull sha1 sha2 crc3
+                        2 atomics fphp asimdhp cpuid asimdrdm lrc
+                        pc dcpop asimddp
+  Model name:           Cortex-A75
+    Model:              1
+    Thread(s) per core: 1
+    Core(s) per socket: 2
+    Socket(s):          1
+    Stepping:           r3p1
+    CPU(s) scaling MHz: 100%
+    CPU max MHz:        2000.0000
+    CPU min MHz:        850.0000
+    BogoMIPS:           26.00
+    Flags:              fp asimd evtstrm aes pmull sha1 sha2 crc3
+                        2 atomics fphp asimdhp cpuid asimdrdm lrc
+                        pc dcpop asimddp
+Vulnerabilities:
+  Itlb multihit:        Not affected
+  L1tf:                 Not affected
+  Mds:                  Not affected
+  Meltdown:             Not affected
+  Spec store bypass:    Not affected
+  Spectre v1:           Mitigation; __user pointer sanitization
+  Spectre v2:           Mitigation; CSV2, BHB
+  Srbds:                Not affected
+  Tsx async abort:      Not affected
+38405.53 ms
+         24952797 function calls (21952767 primitive calls) in 39.890 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      3/1    0.000    0.000   39.890   39.890 {built-in method builtins.exec}
+        1    0.515    0.515   39.890   39.890 ms.py:1(<module>)
+1999999/1    2.577    0.000   31.283   31.283 ms.py:4(mergeSort)
+   999999   20.374    0.000   28.706    0.000 ms.py:12(merge)
+ 19951436    8.332    0.000    8.332    0.000 {method 'append' of 'list' objects}
+        1    0.001    0.001    8.078    8.078 ast.py:56(literal_eval)
+        1    0.178    0.178    6.756    6.756 ast.py:34(parse)
+        1    6.578    6.578    6.578    6.578 {built-in method builtins.compile}
+1000001/1    1.092    0.000    1.321    1.321 ast.py:86(_convert)
+  1000039    0.229    0.000    0.229    0.000 {built-in method builtins.isinstance}
+        1    0.005    0.005    0.008    0.008 {method 'read' of '_io.TextIOWrapper' objects}
+      6/1    0.000    0.000    0.007    0.007 <frozen importlib._bootstrap>:1349(_find_and_load)
+      6/1    0.000    0.000    0.006    0.006 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+      6/1    0.000    0.000    0.006    0.006 <frozen importlib._bootstrap>:911(_load_unlocked)
+      2/1    0.000    0.000    0.006    0.006 <frozen importlib._bootstrap_external>:993(exec_module)
+     16/2    0.000    0.000    0.005    0.003 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+        1    0.000    0.000    0.005    0.005 random.py:1(<module>)
+        1    0.000    0.000    0.003    0.003 <frozen codecs>:319(decode)
+        1    0.003    0.003    0.003    0.003 {built-in method _codecs.utf_8_decode}
+        6    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap>:806(module_from_spec)
+        4    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap_external>:1291(create_module)
+        4    0.002    0.001    0.002    0.001 {built-in method _imp.create_dynamic}
+        6    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap>:1240(_find_spec)
+        6    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap_external>:1524(find_spec)
+        6    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap_external>:1495(_get_spec)
+       22    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1597(find_spec)
+        1    0.000    0.000    0.001    0.001 bisect.py:1(<module>)
+        2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1066(get_code)
+        2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:755(_compile_bytecode)
+        2    0.000    0.000    0.000    0.000 {built-in method marshal.loads}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:416(__enter__)
+       96    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:126(_path_join)
+       30    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:140(_path_stat)
+       30    0.000    0.000    0.000    0.000 {built-in method posix.stat}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:733(_init_module_attrs)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:304(acquire)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1187(get_data)
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.__build_class__}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:632(cached)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:162(__enter__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:615(_get_cached)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1299(exec_module)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:486(cache_from_source)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1592(_get_spec)
+        2    0.000    0.000    0.000    0.000 {built-in method _io.open_code}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:426(_get_module_lock)
+        4    0.000    0.000    0.000    0.000 {built-in method _imp.exec_dynamic}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:124(setdefault)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+      196    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:806(spec_from_file_location)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:420(__exit__)
+       28    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1473(_path_importer_cache)
+        1    0.000    0.000    0.000    0.000 {built-in method _io.open}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:372(release)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:159(_path_isfile)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+      100    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:132(_path_split)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:150(_path_is_mode_type)
+        1    0.000    0.000    0.000    0.000 random.py:126(__init__)
+       36    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+      110    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:491(_verbose_message)
+        1    0.000    0.000    0.000    0.000 random.py:135(seed)
+        2    0.000    0.000    0.000    0.000 {method 'read' of '_io.BufferedReader' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method posix.getcwd}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:74(__new__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1128(find_spec)
+        1    0.000    0.000    0.000    0.000 random.py:110(Random)
+       38    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:670(_classify_pyc)
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        2    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:445(cb)
+        1    0.000    0.000    0.000    0.000 {function Random.seed at 0x73d0f78fe0}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:185(_path_abspath)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1206(path_stats)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:982(find_spec)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:82(remove)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:180(_path_isabs)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:84(_unpack_uint32)
+       18    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1222(__enter__)
+       18    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1226(__exit__)
+       30    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+        6    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:703(_validate_timestamp_pyc)
+        6    0.000    0.000    0.000    0.000 {built-in method _imp.find_frozen}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:645(parent)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:79(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+       27    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+        2    0.000    0.000    0.000    0.000 {built-in method time.time}
+       18    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:134(<genexpr>)
+        6    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+       10    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+       13    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+       30    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        6    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method math.sqrt}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:647(_check_name_wrapper)
+        6    0.000    0.000    0.000    0.000 {built-in method _weakref._remove_dead_weakref}
+       12    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        1    0.000    0.000    0.000    0.000 random.py:222(__init_subclass__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+        6    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0x7452ab3648}
+       12    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:309(__init__)
+        6    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        6    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+       10    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:71(_relax_case)
+        1    0.000    0.000    0.000    0.000 random.py:876(SystemRandom)
+        4    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method posix.register_at_fork}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:599(__init__)
+        6    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        2    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+        1    0.000    0.000    0.000    0.000 {built-in method math.exp}
+        2    0.000    0.000    0.000    0.000 {built-in method math.log}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(__init__)
+        1    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1280(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:653(has_location)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:158(__init__)
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:260(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1157(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1182(get_filename)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:990(create_module)
+
+38405.53 ms in range(1000000000)
